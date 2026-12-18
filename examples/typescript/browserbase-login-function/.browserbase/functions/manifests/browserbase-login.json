@@ -1,0 +1,12 @@
+{
+  "name": "browserbase-login",
+  "config": {
+    "sessionConfig": {
+      "extensionId": "REPLACE_WITH_UPLOADED_STAGEHAND_EXTENSION_ID",
+      "browserSettings": {
+        "recordSession": false,
+        "logSession": false
+      }
+    }
+  }
+}
